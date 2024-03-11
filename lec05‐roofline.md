@@ -1,4 +1,4 @@
-# lec05-roofline
+
 本节课实验目的是绘制给定CPU的roofline模型，目前暂时只支持x86平台。原理上可以在测试kernel那里自由扩展到其它平台。
 
 代码在[cpufp](https://github.com/pigirons/cpufp)基础上修改而来。
