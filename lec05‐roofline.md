@@ -22,3 +22,4 @@
 ![image](https://github.com/PAA-NCIC/PE/assets/18586060/93ad983c-a35c-45fa-ac86-a9ff7c591c66)
 
 ## roofline绘制
+参考 [likwid](https://github.com/RRZE-HPC/likwid/wiki/Tutorial%3A-Empirical-Roofline-Model)
