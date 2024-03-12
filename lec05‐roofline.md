@@ -21,5 +21,51 @@
 ### 结果样例  
 ![image](https://github.com/PAA-NCIC/PE/assets/18586060/93ad983c-a35c-45fa-ac86-a9ff7c591c66)
 
-## roofline绘制
+## roofline绘制 
+![image](https://github.com/PAA-NCIC/PE/assets/18586060/e2762083-1ce6-4092-913c-ff05369f927e)
+
+下面是画图示例代码。代码运行版本，python 3.12.0，不能确保所有python版本都能正常运行。
+
+```import matplotlib.pyplot as plt
+import numpy as np
+
+#aritmatic intensity
+ai = np.arange(0, 25, 0.1)
+
+# for avx512
+avx512_dp = 1277.8
+avx512_bw = 83.9
+perf_roofline_avx512 = np.array([avx512_bw * x if avx512_bw * x < avx512_dp else avx512_dp for x in ai ])
+
+#for avx
+# avx_dp = 319.3
+# avx_bw = 84.9
+# perf_roofline_avx = [avx_bw * x if avx_bw * x < avx_dp else avx_dp for x in ai ]
+
+#for sse, int5 ....
+#you can add yourself
+
+#your application
+ai_app = 10
+perf_app = 200
+
+
+plt.plot(ai, perf_roofline_avx512, label='avx512')
+# plt.plot(ai, perf_roofline_avx, label='avx')
+
+plt.plot(ai_app, perf_app, 'r-*')
+plt.text(ai_app, perf_app+20, 'your application', fontsize=12, ha='center', va='bottom', color='red')
+#x label, y label
+plt.xlabel('Arithmetic Intensity')
+plt.ylabel('Gflop/s')
+#fig title 
+plt.title('Roofline model')
+#legend
+plt.legend(loc='lower right')
+plt.ylim([0,1400])
+#plt.savefig("test.png")
+# plt.legend()
+
+plt.show()
+```
 参考 [likwid](https://github.com/RRZE-HPC/likwid/wiki/Tutorial%3A-Empirical-Roofline-Model)
