@@ -16,6 +16,6 @@ _**PE**_ is an abbreviation for _**P**_erformance _**E**_ngineering.
 
 # 实验课程列表
 [lec05-roofline](https://github.com/PAA-NCIC/PE/wiki/lec05%E2%80%90roofline)  
-[lec06-peak cpu performance](https://github.com/PAA-NCIC/PE/wiki/lec06%E2%80%90peak-cpu-performance)
+[lec06-peak cpu performance](https://github.com/PAA-NCIC/PE/wiki/lec06%E2%80%90peak-cpu-performance)  
 [lec07-data access](https://github.com/PAA-NCIC/PE/wiki/lec07-data-access)
 # 主要参考资料
