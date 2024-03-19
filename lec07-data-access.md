@@ -21,6 +21,7 @@ ln -sf ./make.inc.example/make.inc.gcc make.inc
 
 ### 结果：
 <img src="./lec07-data-access.assets/latency_local.png" alt="latency_local" style="zoom: 50%;" />
+
 ### 运行代码
 ```bash
 cd src/code/lec07_data_access
@@ -44,6 +45,7 @@ gnuplot ./plot/plot_latency_local.plt
 ## 实验2
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319144226247.png" alt="image-20240319144226247" style="zoom:50%;" />
+
 ### 运行代码
 ```bash
 cd src/code/lec07_data_access
@@ -53,6 +55,7 @@ gnuplot ./plot/plot_latency_local_remote.plt
 ## 实验3
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319144821909.png" alt="image-20240319144821909" style="zoom:50%;" />
+
 ### 运行代码：
 ```bash
 cd src/code/lec07_data_access
@@ -61,6 +64,7 @@ gnuplot ./plot/plot_bandwidth_local_remote.plt
 ## 实验4
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319145001234.png" alt="image-20240319145001234" style="zoom:50%;" />
+
 ### 运行代码：
 ```bash
 cd src/code/lec07_data_access
@@ -69,6 +73,7 @@ gnuplot ./plot/plot_memory_bandwidth_local_remote.plt
 ## 实验5
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319145305143.png" alt="image-20240319145305143" style="zoom:50%;" />
+
 ### 运行代码：
 ```bash
 cd src/code/lec07_data_access
@@ -86,6 +91,7 @@ gnuplot ./plot/plot_bandwidth_multichain.plt
 ## 实验6
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319145633054.png" alt="image-20240319145633054" style="zoom:50%;" />
+
 ### 运行代码：
 ```bash
 cd src/code/lec07_data_access
@@ -96,6 +102,7 @@ gnuplot ./plot/plot_memory_bandwidth_multichain.plt
 ## 实验7
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319145909088.png" alt="image-20240319145909088" style="zoom:50%;" />
+
 ### 运行代码：
 ```bash
 cd src/code/lec07_data_access
@@ -113,6 +120,7 @@ gnuplot ./plot/plot_memory_bandwidth_multichain_remote.plt
 ## 实验8
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319150918243.png" alt="image-20240319150918243" style="zoom:50%;" />
+
 ### 运行代码：
 ```bash
 cd src/code/lec07_data_access
@@ -125,6 +133,7 @@ gnuplot ./plot/plot_bandwidth_address_ordered.plt
 ## 实验9
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319151650294.png" alt="image-20240319151650294" style="zoom:50%;" />
+
 ### 运行代码：
 ```bash
 cd src/code/lec07_data_access
@@ -138,6 +147,7 @@ gnuplot ./plot/plot_bandwidth_ptrchase_random_sequential.plt
 ## 实验10
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319152024839.png" alt="image-20240319152024839" style="zoom:50%;" />
+
 ### 运行代码：
 ```bash
 cd src/code/lec07_data_access
@@ -148,6 +158,7 @@ gnuplot ./plot/plot_memory_bandwidth_ptrchase_random_sequential.plt
 ## 实验11
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319152410348.png" alt="image-20240319152410348" style="zoom:50%;" />
+
 ### 运行代码：
 ```bash
 cd src/code/lec07_data_access
@@ -165,6 +176,7 @@ gnuplot ./plot/plot_memory_bandwidth_prefetch.plt
 ## 实验12
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319152859719.png" alt="image-20240319152859719" style="zoom:50%;" />
+
 ### 运行代码：
 ```bash
 cd src/code/lec07_data_access
@@ -175,6 +187,7 @@ gnuplot ./plot/plot_memory_bandwidth_various.plt
 ## 实验13
 ### 结果：
 <img src="./lec07-data-access.assets/image-20240319153034330.png" alt="image-20240319153034330" style="zoom:50%;" />
+
 ### 运行代码：
 ```bash
 cd src/code/lec07_data_access
